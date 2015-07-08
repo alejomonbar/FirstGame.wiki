@@ -12,7 +12,7 @@ The player can change the character. In early levels the characters only have so
 
 Level Design
 
-Levels should be focused around a single puzzle consist in  touch some point in the level, combines the skills of each character.
+Levels should be focused around a single puzzle consist in  touch some point with a character in the level, combines the skills of each character.
 
 Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
 
@@ -23,12 +23,10 @@ Scenes
 Main Menu (needs continue button to avoid level select when possible)
 Level Select
 Gameplay
-Controls/Input
 
 Swipe based controls
-Swipe left/right to move left/right
-Swipe up to jump
-Tap to cancel movement
+Swipe left/right to move left/right -> left side
+Swipe up/ down to jump/ apply the ability  -> right side
 When near ladder, swipe up/down to climb
 Tap and hold to rewind time
 Classes/CCBs
