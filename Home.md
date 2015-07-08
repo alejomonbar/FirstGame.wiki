@@ -2,17 +2,17 @@ Game Design
 
 Objective
 
-Collect all the bacon in each level. Levels should feature a single puzzle and focus on of reflex based challenges. This rule might be broken in early levels while the controls are being taught.
+Collect all the coins in the level and get to the goal. Levels should feature a single puzzle and focus on the characteristics of three characters. These characters have certain skills like can fly, heavy or jump.
 
 Gameplay Mechanics
 
-The game uses normal platformer physics. A player can move, jump and climb. Enemies are killed by jumping on top of them. The world contains the player, enemies, platforms, and objects (e.g. bacon, keys, gates).
+The game uses normal platformer physics. A player can move, jump and climb. the player can lost the game if don't follow the correct order. The world contains the player, platforms, and objects (e.g. button, doors...).
 
-The player can rewind time (all the way to the start of the level). In early levels rewind can be used to undo mistakes. In later levels the game will introduce objects that are do not rewind. An example of this would be a key at the bottom of a pit the player cannot jump out of. The play jumps down to retrieve the key and then rewinds time -- the key will come back to the top of the pit with the player. This will allow for more variation in level creation.
+The player can change the character. In early levels the characters only have some skills. In later levels the game will introduce more skills. An example of this would be a the possibility of dig. 
 
 Level Design
 
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
+Levels should be focused around a single puzzle consist in  touch some point in the level, combines the skills of each character.
 
 Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
 
