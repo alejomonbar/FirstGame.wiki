@@ -2,17 +2,17 @@ Game Design
 
 Objective
 
-Collect all the coins in the level and get to the goal. Levels should feature a single puzzle and focus on the characteristics of three characters. These characters have certain skills like can fly, heavy or jump.
+Use three different characters through puzzle leves and get a goal. The puzzle focus in use the characteristics of these three characters to use their skills (jump, fly and heavy). 
 
 Gameplay Mechanics
 
-The game uses normal platformer physics. A player can move, jump and climb. the player can lost the game if don't follow the correct order. The world contains the player, platforms, and objects (e.g. button, doors...).
+The game uses normal platformer physics. A player can move and use a special characteristic. The player can lost the game if don't follow the correct order. The world contains the player, platforms, and objects (e.g. button, doors...).
 
-The player can change the character. In early levels the characters only have some skills. In later levels the game will introduce more skills. An example of this would be a the possibility of dig. 
+The player can change the character touch in the left half part of the screen. In early levels the characters only have one skills each one. In later levels the game will introduce more skills (optional). An example of this would be a the possibility of dig. 
 
 Level Design
 
-Levels should be focused around a single puzzle consist in  touch some point with a character in the level, combines the skills of each character.
+Levels should be focused around puzzles in a complete level which involve adventure, combines the skills of each character.
 
 Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
 
@@ -26,9 +26,7 @@ Gameplay
 
 Swipe based controls
 Swipe left/right to move left/right -> left side
-Swipe up/ down to jump/ apply the ability  -> right side
-When near ladder, swipe up/down to climb
-Tap and hold to rewind time
+touch apply the ability  -> right side
 Classes/CCBs
 
 Scenes
@@ -38,44 +36,27 @@ Gameplay
 Nodes/Sprites
 Entity (abstract superclass)
 Player
-Enemy
 WorldObject (abstract superclass)
-Bacon
-Keys
-Gates
 MVP Milestones
 
-Week 1 (7/7 - 7/11/2014)
+Week 1 (7/7 - 07/13/2015)
 
 Implement platformer physics
-Add gravity to all entities/objects
-Entity movement
-Jump
-Climbing
-Resolve player/enemy death
-Control scheme for player
-Week 2 (7/14 - 7/18/2014) - finishing a playable build
+character movement -> swipe in the left side (left- right) 
+character ability -> Special Ability (touch) - Apply multitouch screen
+change character -> touch left part of the screen
 
-Implement keys and gates
-Rewind implementation -- get started on this ASAP!!
-Start implementing objects immune to rewind
-Week 3 (7/21 - 7/25/2014)
+Week 2 (7/14 - 7/20/2015) - finishing a playable build
 
-Finish and polish rewind implementation
-Level design -- playtest often!!
-Save user data -- how many bacon collected in each level
-Week 4 (7/28 - 8/1/2014) - finishing core gameplay
+Create the leves (5)
+create the menu and the options
+
+Week 3 (7/21 - 7/27/2015)
+
+Finish and polish the characters movements and change the character
+
+Week 4 (7/28 - 8/3/2015) - finishing core gameplay
 
 Refine levels -- playtest even more often!!
 Refine control scheme
-Week 5 (8/4 - 8/8/2014)
 
-Level select scene
-Determine what other polish is needed
-Week 6 (8/11 - 8/15/2014) - finishing the polish
-
-Work on rewinding particle effects
-Integrate analytics
-Screenshots
-Write game description for App store
-Play around with Apportable to see if Android release is feasible
